@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-11-27T01:12:00+01:00",
-    "generated_for_date": "2026-11-27",
+    "generated_at": "2026-11-28T21:51:36+01:00",
+    "generated_for_date": "2026-11-28",
     "generator": "cowork/senican-mesto-feed",
     "primary_source": "https://www.senica.sk",
-    "note": "BEH 27. 11. 2026. Podujatia: 8 z TIC API + 1 zo senica.sk Pozvánky (Vianočný koncert V. Šusteková 27. 11.). Kino (Mama a Tato sú Božskí, Hry o život, Všetci fotri sú lotri) vynechané; Záhorácka deska – Bál (29. 11.) ZRUŠENÉ, vynechané. Adventný koncert 10. 12. vypadol z limitu 9 položiek. Z mesta: 4 nové články z 26. 11. Zo zápisníka MsP bez nových článkov od 2. 9. Servis: novembrová odstávka (25. 11.) expirovala, ostáva 1. 12. Transparentnosť bez zmeny. Pozn.: generated_at s offsetom +01:00 (zimný čas SEČ).",
+    "note": "BEH 28. 11. 2026 (druhý, večerný). Podujatia: 9 z TIC API, 1 zo senica.sk Pozvánky (Adventný koncert J. J. Ryba 10. 12. – v načítanej časti TIC API nebol). Dnešné podujatia 28. 11. vynechané (už prebehli); kino (Mama a Tato sú Božskí, Hry o život, Všetci fotri sú lotri) vynechané; Záhorácka deska – Bál ZRUŠENÉ, vynechané. TIC API čítané čiastočne (17 udalostí do 4. 12.). Z mesta: 'Oznam Mestkého úradu Senica' vynechaný (bez obsahu); pridaný článok o Dni vďakyvzdania namiesto Literárnej Senice. Zo zápisníka MsP bez nových článkov od 2. 9. Servis: odstávka 1. 12. stále aktívna (november expiroval). Transparentnosť bez zmeny. Offset +01:00 (SEČ).",
     "ghost_tags": {
       "z_mesta": "z-mesta",
       "podujatia": "podujatia",
@@ -21,6 +21,24 @@
     "badge": "Z mesta",
     "items": [
       {
+        "headline": "Senicu čaká december plný koncertov a tradícií",
+        "summary": "Vianočný program štartuje túto sobotu spoločným aranžovaním Adventný veniec z Kunova v Spoločenskom dome v Kunove, potom pokračujú koncerty a predstavenia počas celého decembra.",
+        "date": "2026-11-27",
+        "date_label": "27. 11. 2026",
+        "source_label": "Zdroj: mesto Senica",
+        "source_category": "Spravodajstvo",
+        "source_url": "https://senica.sk/clanok/vianoce-v-senici-opaet-plne-hudby-a-tradicii"
+      },
+      {
+        "headline": "Noc vonku prvý raz aj v Senici",
+        "summary": "Podujatie Noc vonku sa po prvý raz uskutoční aj v Senici.",
+        "date": "2026-11-27",
+        "date_label": "27. 11. 2026",
+        "source_label": "Zdroj: mesto Senica",
+        "source_category": "Spravodajstvo",
+        "source_url": "https://senica.sk/clanok/noc-vonku-po-prvykrat-aj-v-senici"
+      },
+      {
         "headline": "Zdieľané bicykle SenicaBajk končia sezónu skôr",
         "summary": "Pre zhoršujúce sa počasie sa tretia sezóna SenicaBajk uzatvára už v piatok 27. novembra namiesto plánovaného 30. novembra.",
         "date": "2026-11-26",
@@ -30,26 +48,8 @@
         "source_url": "https://senica.sk/clanok/3-sezona-senicabajk-sa-konci"
       },
       {
-        "headline": "Na rieke Teplica sa začala revitalizácia",
-        "summary": "V rámci medzinárodného projektu ReBioClim z programu Interreg Central Europe sa začali práce, ktoré majú rieke Teplica dať novú podobu a prospieť jej okoliu.",
-        "date": "2026-11-26",
-        "date_label": "26. 11. 2026",
-        "source_label": "Zdroj: mesto Senica",
-        "source_category": "Spravodajstvo",
-        "source_url": "https://senica.sk/clanok/rieka-teplica-dostane-novu-podobu"
-      },
-      {
-        "headline": "Jubilejná Literárna Senica pozná víťazov",
-        "summary": "Celoslovenská autorská súťaž Literárna Senica Ladislava Novomeského uzavrela 40. ročník. Ceny laureátom odovzdali v stredu 25. novembra v budove DAV.",
-        "date": "2026-11-26",
-        "date_label": "26. 11. 2026",
-        "source_label": "Zdroj: mesto Senica",
-        "source_category": "Spravodajstvo",
-        "source_url": "https://senica.sk/clanok/pozname-vitazov-40-rocnika-literarnej-senice"
-      },
-      {
-        "headline": "Študenti priblížili Deň vďakyvzdania",
-        "summary": "Študenti bilingválneho odboru Obchodnej akadémie v Senici pripravili kultúrno-vzdelávací program o histórii prvého Dňa vďakyvzdania z roku 1621.",
+        "headline": "Študenti v Senici znovu oslávili Deň vďakyvzdania",
+        "summary": "Študenti opäť pripomenuli americký sviatok Deň vďakyvzdania.",
         "date": "2026-11-26",
         "date_label": "26. 11. 2026",
         "source_label": "Zdroj: mesto Senica",
@@ -70,56 +70,6 @@
       "Komunita"
     ],
     "items": [
-      {
-        "name": "Vianočný koncert Viera Šusteková a hostia",
-        "date": "2026-11-27",
-        "day": "27",
-        "month": "November",
-        "time": "18:00",
-        "venue": "Evanjelický kostol, Hollého 747, Senica",
-        "category": "Kultúra",
-        "source_url": "https://senica.sk/clanok/10808-vianocny-koncert-viera-sustekova-a-hostia"
-      },
-      {
-        "name": "Tvorivá sobota",
-        "date": "2026-11-28",
-        "day": "28",
-        "month": "November",
-        "time": "09:30",
-        "venue": "Záhorská knižnica, Vajanského 28, Senica",
-        "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/tvoriva-sobota-5/"
-      },
-      {
-        "name": "Dobročinná burza kníh",
-        "date": "2026-11-28",
-        "day": "28",
-        "month": "November",
-        "time": "10:00",
-        "venue": "Centrum voľného času, Sadová 646/8, Senica",
-        "category": "Komunita",
-        "source_url": "https://ticsenica.sk/podujatie/dobrocinna-burza-knih-4/"
-      },
-      {
-        "name": "Podoby pravdy",
-        "date": "2026-11-28",
-        "day": "28",
-        "month": "November",
-        "time": "15:00",
-        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
-        "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/podoby-pravdy/"
-      },
-      {
-        "name": "Adventný veniec",
-        "date": "2026-11-28",
-        "day": "28",
-        "month": "November",
-        "time": "15:00",
-        "venue": "SD Kunov, Kunov 64, Senica",
-        "category": "Komunita",
-        "source_url": "https://ticsenica.sk/podujatie/adventny-veniec-2/"
-      },
       {
         "name": "Rozsvietenie vianočnej výzdoby + prvej sviece na adventnom venci",
         "date": "2026-11-29",
@@ -151,6 +101,26 @@
         "source_url": "https://ticsenica.sk/podujatie/klub-podporka-22/"
       },
       {
+        "name": "Relax cvičenie",
+        "date": "2026-12-02",
+        "day": "2",
+        "month": "December",
+        "time": "10:00",
+        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
+        "category": "Šport",
+        "source_url": "https://ticsenica.sk/podujatie/relax-cvicenie-18/"
+      },
+      {
+        "name": "Pletko stretko",
+        "date": "2026-12-02",
+        "day": "2",
+        "month": "December",
+        "time": "15:00",
+        "venue": "Záhorská knižnica, Vajanského 28, Senica",
+        "category": "Komunita",
+        "source_url": "https://ticsenica.sk/podujatie/pletko-stretko-12/"
+      },
+      {
         "name": "Zdravé nôžky s odborníkom",
         "date": "2026-12-02",
         "day": "2",
@@ -159,6 +129,46 @@
         "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
         "category": "Komunita",
         "source_url": "https://ticsenica.sk/podujatie/zdrave-nozky-s-odbornikom/"
+      },
+      {
+        "name": "Ozdoba na stromček",
+        "date": "2026-12-03",
+        "day": "3",
+        "month": "December",
+        "time": "08:00",
+        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/ozdoba-na-stromcek/"
+      },
+      {
+        "name": "Kreatívny štvrtok s Martou",
+        "date": "2026-12-03",
+        "day": "3",
+        "month": "December",
+        "time": "16:00",
+        "venue": "Ženské komunitné centrum Senica, Janka Kráľa 3, Senica",
+        "category": "Komunita",
+        "source_url": "https://ticsenica.sk/podujatie/kreativny-stvrtok-s-martou-zavesna-hviezda/"
+      },
+      {
+        "name": "Waldorfská herníčka",
+        "date": "2026-12-04",
+        "day": "4",
+        "month": "December",
+        "time": "09:30",
+        "venue": "Záhorská knižnica, Vajanského 28, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/waldorfska-hernicka-5/"
+      },
+      {
+        "name": "Adventný koncert: Jakub Jan Ryba – Česká mše vánočná",
+        "date": "2026-12-10",
+        "day": "10",
+        "month": "December",
+        "time": "16:00",
+        "venue": "Dom kultúry (MsKS), Senica",
+        "category": "Kultúra",
+        "source_url": "https://senica.sk/clanok/adventny-koncert-jakub-jan-ryba-ceska-mse-vanocna"
       }
     ]
   },

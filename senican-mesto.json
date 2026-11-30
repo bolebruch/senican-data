@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-11-28T21:51:36+01:00",
-    "generated_for_date": "2026-11-28",
+    "generated_at": "2026-11-29T21:39:24+01:00",
+    "generated_for_date": "2026-11-29",
     "generator": "cowork/senican-mesto-feed",
     "primary_source": "https://www.senica.sk",
-    "note": "BEH 28. 11. 2026 (druhý, večerný). Podujatia: 9 z TIC API, 1 zo senica.sk Pozvánky (Adventný koncert J. J. Ryba 10. 12. – v načítanej časti TIC API nebol). Dnešné podujatia 28. 11. vynechané (už prebehli); kino (Mama a Tato sú Božskí, Hry o život, Všetci fotri sú lotri) vynechané; Záhorácka deska – Bál ZRUŠENÉ, vynechané. TIC API čítané čiastočne (17 udalostí do 4. 12.). Z mesta: 'Oznam Mestkého úradu Senica' vynechaný (bez obsahu); pridaný článok o Dni vďakyvzdania namiesto Literárnej Senice. Zo zápisníka MsP bez nových článkov od 2. 9. Servis: odstávka 1. 12. stále aktívna (november expiroval). Transparentnosť bez zmeny. Offset +01:00 (SEČ).",
+    "note": "BEH 29. 11. 2026 (večerný). Podujatia: 8 z TIC API, 1 zo senica.sk Pozvánky (Adventný koncert J. J. Ryba 10. 12.). Dnešné podujatia 29. 11. vynechané (už prebehli); kino (Všetci fotri sú lotri) vynechané; Záhorácka doska – Bál a Pinocchio (5. 12.) ZRUŠENÉ, vynechané; Vedecká adventná sobota bez miesta vynechaná. Nové: SWAP oblečenia, Nedeľný ateliér, Mikuláš na námestí. Z mesta, Servis (odstávka 1. 12.) a Transparentnosť bez zmeny. Offset +01:00 (SEČ).",
     "ghost_tags": {
       "z_mesta": "z-mesta",
       "podujatia": "podujatia",
@@ -71,16 +71,6 @@
     ],
     "items": [
       {
-        "name": "Rozsvietenie vianočnej výzdoby + prvej sviece na adventnom venci",
-        "date": "2026-11-29",
-        "day": "29",
-        "month": "November",
-        "time": "17:00",
-        "venue": "Mesto Senica",
-        "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/rozsvietenie-vianocnej-vyzdoby-prvej-sviece-na-adventnom-venci/"
-      },
-      {
         "name": "Adventná rozprávka",
         "date": "2026-12-01",
         "day": "1",
@@ -111,26 +101,6 @@
         "source_url": "https://ticsenica.sk/podujatie/relax-cvicenie-18/"
       },
       {
-        "name": "Pletko stretko",
-        "date": "2026-12-02",
-        "day": "2",
-        "month": "December",
-        "time": "15:00",
-        "venue": "Záhorská knižnica, Vajanského 28, Senica",
-        "category": "Komunita",
-        "source_url": "https://ticsenica.sk/podujatie/pletko-stretko-12/"
-      },
-      {
-        "name": "Zdravé nôžky s odborníkom",
-        "date": "2026-12-02",
-        "day": "2",
-        "month": "December",
-        "time": "16:00",
-        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
-        "category": "Komunita",
-        "source_url": "https://ticsenica.sk/podujatie/zdrave-nozky-s-odbornikom/"
-      },
-      {
         "name": "Ozdoba na stromček",
         "date": "2026-12-03",
         "day": "3",
@@ -151,14 +121,34 @@
         "source_url": "https://ticsenica.sk/podujatie/kreativny-stvrtok-s-martou-zavesna-hviezda/"
       },
       {
-        "name": "Waldorfská herníčka",
-        "date": "2026-12-04",
-        "day": "4",
+        "name": "SWAP oblečenia",
+        "date": "2026-12-05",
+        "day": "5",
         "month": "December",
-        "time": "09:30",
-        "venue": "Záhorská knižnica, Vajanského 28, Senica",
+        "time": "09:00",
+        "venue": "Ženské komunitné centrum Senica, Janka Kráľa 3, Senica",
+        "category": "Komunita",
+        "source_url": "https://ticsenica.sk/podujatie/swap-oblecenia-3/"
+      },
+      {
+        "name": "Nedeľný ateliér",
+        "date": "2026-12-06",
+        "day": "6",
+        "month": "December",
+        "time": "14:00",
+        "venue": "Záhorská galéria Jána Mudrocha, Sadová 619/3, Senica",
         "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/waldorfska-hernicka-5/"
+        "source_url": "https://ticsenica.sk/podujatie/nedelny-atelier-13/"
+      },
+      {
+        "name": "Mikuláš na námestí",
+        "date": "2026-12-06",
+        "day": "6",
+        "month": "December",
+        "time": "16:00",
+        "venue": "Námestie oslobodenia, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/mikulas-na-namesti/"
       },
       {
         "name": "Adventný koncert: Jakub Jan Ryba – Česká mše vánočná",
@@ -168,7 +158,7 @@
         "time": "16:00",
         "venue": "Dom kultúry (MsKS), Senica",
         "category": "Kultúra",
-        "source_url": "https://senica.sk/clanok/adventny-koncert-jakub-jan-ryba-ceska-mse-vanocna"
+        "source_url": "https://senica.sk/clanok/adventny-koncert-jakub-jan-ryba-ceska-mse-vianocna"
       }
     ]
   },

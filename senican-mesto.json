@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-03T20:08:00+01:00",
-    "generated_for_date": "2026-12-03",
+    "generated_at": "2026-12-04T20:06:00+01:00",
+    "generated_for_date": "2026-12-04",
     "generator": "cowork/senican-mesto-feed",
     "primary_source": "https://www.senica.sk",
-    "note": "BEH 3. 12. 2026 (večerný). Podujatia: 8 z TIC API, 1 zo senica.sk Pozvánky (TriKáčko – komunitný knižný klub). Dnešné (3. 12.) podujatia už prebehli → vynechané. Kino vynechané (Niečo ako rodina, 3 želania pre Popolušku, Chica Checa, Ebenezer); Pinocchio (5. 12.) ZRUŠENÉ; Vedecká adventná sobota bez miesta vynechaná. Nové: Klub Podporka (8. 12.) a Relax cvičenie (9. 12.). Z mesta: nové Charitatívny predaj (15. 12.) a ceny parkovacích kariet 2027. Servis: bez aktívnych odstávok. Transparentnosť bez zmeny. Offset +01:00 (SEČ).",
+    "note": "BEH 4. 12. 2026 (večerný). Podujatia: 8 z TIC API, 1 zo senica.sk Pozvánky (TriKáčko). Dnešné (4. 12.) podujatia už prebehli → vynechané. Kino vynechané (3 želania pre Popolušku, Chica Checa, Ebenezer, Niečo ako rodina); Pinocchio (5. 12.) ZRUŠENÉ; Vedecká adventná sobota bez miesta vynechaná. Nové: Vianočný workshop pre dospelých (9. 12.; = pozvánka Tvorba vianočných dekorácií). Ďalšie v poradí mimo limitu: Adventný koncert J. J. Ryba (10. 12., Dom kultúry). Z mesta bez nových článkov. Servis: decembrová odstávka elektriny (1. 12.) už prebehla → bez aktívnych odstávok. Transparentnosť bez zmeny. Offset +01:00 (SEČ).",
     "ghost_tags": {
       "z_mesta": "z-mesta",
       "podujatia": "podujatia",
@@ -70,16 +70,6 @@
       "Komunita"
     ],
     "items": [
-      {
-        "name": "Waldorfská herníčka",
-        "date": "2026-12-04",
-        "day": "4",
-        "month": "December",
-        "time": "09:30",
-        "venue": "Záhorská knižnica, Vajanského 28, Senica",
-        "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/waldorfska-hernicka-5/"
-      },
       {
         "name": "SWAP oblečenia",
         "date": "2026-12-05",
@@ -159,6 +149,16 @@
         "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
         "category": "Šport",
         "source_url": "https://ticsenica.sk/podujatie/relax-cvicenie-19/"
+      },
+      {
+        "name": "Vianočný workshop pre dospelých",
+        "date": "2026-12-09",
+        "day": "9",
+        "month": "December",
+        "time": "16:30",
+        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/vianocny-workshop-pre-dospelych/"
       }
     ]
   },

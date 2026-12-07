@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-04T20:06:00+01:00",
-    "generated_for_date": "2026-12-04",
+    "generated_at": "2026-12-06T20:06:00+01:00",
+    "generated_for_date": "2026-12-06",
     "generator": "cowork/senican-mesto-feed",
     "primary_source": "https://www.senica.sk",
-    "note": "BEH 4. 12. 2026 (večerný). Podujatia: 8 z TIC API, 1 zo senica.sk Pozvánky (TriKáčko). Dnešné (4. 12.) podujatia už prebehli → vynechané. Kino vynechané (3 želania pre Popolušku, Chica Checa, Ebenezer, Niečo ako rodina); Pinocchio (5. 12.) ZRUŠENÉ; Vedecká adventná sobota bez miesta vynechaná. Nové: Vianočný workshop pre dospelých (9. 12.; = pozvánka Tvorba vianočných dekorácií). Ďalšie v poradí mimo limitu: Adventný koncert J. J. Ryba (10. 12., Dom kultúry). Z mesta bez nových článkov. Servis: decembrová odstávka elektriny (1. 12.) už prebehla → bez aktívnych odstávok. Transparentnosť bez zmeny. Offset +01:00 (SEČ).",
+    "note": "BEH 6. 12. 2026 (večerný). Podujatia: 9 z TIC API, 0 zo senica.sk Pozvánky (nové pozvánky už v TIC alebo bez dátumu/len v obrázku – Advent v ZUŠ). Dnešné (6. 12.) podujatia už prebehli → vynechané (Nedeľný ateliér, Mikuláš na námestí). Kino vynechané (Niečo ako rodina). Nové: Ozdoba na stromček, Vianoce v Múzeu – modrotlač, Česká mše vianočná (10. 12., 16:00 aj 18:00, Dom kultúry), Zvukohry. Mimo limitu: Kreatívny štvrtok s Martou, Zvuková relaxácia (10. 12.), Vianočný koncert – Pocta Whitney Houston (11. 12.), Vianočné dielne (12. 12.), Vianočný charitatívny predaj (15. 12.). Z mesta bez nových článkov. Servis: posledná odstávka (december, 1. 12.) prebehla → bez aktívnych. Transparentnosť bez zmeny. Offset +01:00 (SEČ).",
     "ghost_tags": {
       "z_mesta": "z-mesta",
       "podujatia": "podujatia",
@@ -71,46 +71,6 @@
     ],
     "items": [
       {
-        "name": "SWAP oblečenia",
-        "date": "2026-12-05",
-        "day": "5",
-        "month": "December",
-        "time": "09:00",
-        "venue": "Ženské komunitné centrum Senica, Janka Kráľa 3, Senica",
-        "category": "Komunita",
-        "source_url": "https://ticsenica.sk/podujatie/swap-oblecenia-3/"
-      },
-      {
-        "name": "TriKáčko – komunitný knižný klub",
-        "date": "2026-12-05",
-        "day": "5",
-        "month": "December",
-        "time": "09:30",
-        "venue": "Záhorská knižnica (klubovňa), Senica",
-        "category": "Kultúra",
-        "source_url": "https://senica.sk/clanok/10862-trikacko-komunitny-knizny-klub"
-      },
-      {
-        "name": "Nedeľný ateliér",
-        "date": "2026-12-06",
-        "day": "6",
-        "month": "December",
-        "time": "14:00",
-        "venue": "Záhorská galéria Jána Mudrocha, Sadová 619/3, Senica",
-        "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/nedelny-atelier-13/"
-      },
-      {
-        "name": "Mikuláš na námestí",
-        "date": "2026-12-06",
-        "day": "6",
-        "month": "December",
-        "time": "16:00",
-        "venue": "Námestie oslobodenia, Senica",
-        "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/mikulas-na-namesti/"
-      },
-      {
         "name": "Adventná rozprávka",
         "date": "2026-12-08",
         "day": "8",
@@ -159,6 +119,46 @@
         "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
         "category": "Kultúra",
         "source_url": "https://ticsenica.sk/podujatie/vianocny-workshop-pre-dospelych/"
+      },
+      {
+        "name": "Ozdoba na stromček",
+        "date": "2026-12-10",
+        "day": "10",
+        "month": "December",
+        "time": "08:00",
+        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/ozdoba-na-stromcek-2/"
+      },
+      {
+        "name": "Vianoce v Múzeu – modrotlač",
+        "date": "2026-12-10",
+        "day": "10",
+        "month": "December",
+        "time": "08:00",
+        "venue": "Múzeum Senica, Štefánikova 724/20, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/vianoce-v-muzeu-modrotlac/"
+      },
+      {
+        "name": "Česká mše vianočná",
+        "date": "2026-12-10",
+        "day": "10",
+        "month": "December",
+        "time": "16:00",
+        "venue": "Dom kultúry, Námestie oslobodenia 11/17, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/ceska-mse-vanocni/"
+      },
+      {
+        "name": "Zvukohry",
+        "date": "2026-12-10",
+        "day": "10",
+        "month": "December",
+        "time": "16:00",
+        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/zvukohry-6/"
       }
     ]
   },

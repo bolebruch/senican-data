@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "1.0",
-    "generated_at": "2026-12-08T20:50:00+01:00",
-    "generated_for_date": "2026-12-08",
+    "generated_at": "2026-12-09T20:07:07+01:00",
+    "generated_for_date": "2026-12-09",
     "generator": "cowork/senican-mesto-feed",
     "primary_source": "https://www.senica.sk",
-    "note": "BEH 8. 12. 2026 (večerný). Podujatia: 9 z TIC API, 0 zo senica.sk Pozvánky (Tvorba vianočných dekorácií 9. 12. – len plagát v obrázku, pravdepodobne duplicita Vianočného workshopu; Metamorfózy 14. 12. a Ples dôchodcov 5. 2. 2027 mimo limitu). Dnešné (8. 12.) podujatia už prebehli → vynechané. Nové: Vianočný koncert tanečného odboru ZUŠ (9. 12.), Vianočná dedina 2026 na námestí (11. 12.), Pocta Whitney Houston (11. 12.). Mimo limitu: Angličtina pre seniorov, Kreatívny štvrtok s Martou, Klub začínajúcich autorov, Zvuková relaxácia (10. 12.), Autorská brošňa, Vianoce v Stonôžke (11. 12.), Vianočné dielne a korčuľovanie (12. 12.). Z mesta: 3 nové články (SZTP, MŠ Hollého 40 rokov, mikulášsky víkend). Servis: bez aktívnych odstávok (posledná – december – prebehla 1. 12.). Transparentnosť bez zmeny (zoznam MsZ na web_fetch vrátil starší cache). Offset +01:00 (SEČ).",
+    "note": "BEH 9. 12. 2026 (večerný). Podujatia: 9 z TIC API, 0 zo senica.sk Pozvánky (Tvorba vianočných dekorácií 9. 12. už prebehla; Metamorfózy 14. 12., Vianočný charitatívny predaj 15. 12. a Ples dôchodcov 5. 2. 2027 mimo limitu; ostatné pozvánky sú duplicitné s TIC). Dnešné (9. 12.) podujatia už prebehli → vynechané. Nové: Autorská brošňa (ZGJM, 11. 12.), Vianoce v Stonôžke (11. 12.), Korčuľovanie pre verejnosť (12. 12.). Česká mše vánoční má 10. 12. aj reprízu o 18:00. Mimo limitu: Angličtina pre seniorov, Kreatívny štvrtok s Martou, Klub začínajúcich autorov, Zvuková relaxácia (10. 12.), Vianočné dielne, Vianočná dedina (12.–13. 12.), ďalšie korčuľovanie. Z mesta: 1 nový článok (Dobro v meste 2026). Servis: bez aktívnych odstávok (decembrová prebehla 1. 12.). Transparentnosť bez zmeny. Offset +01:00 (SEČ).",
     "ghost_tags": {
       "z_mesta": "z-mesta",
       "podujatia": "podujatia",
@@ -20,6 +20,15 @@
     "attribution_url": "https://www.senica.sk/kategoria/spravodajstvo",
     "badge": "Z mesta",
     "items": [
+      {
+        "headline": "Dvadsať dobrovoľníkov zo Senice dostalo ocenenie Dobro v meste",
+        "summary": "Ocenenia odovzdali v utorok 8. decembra, na Medzinárodný deň dobrovoľníkov, v DAV-e; podujatie pripravila Senica 2.0 s mestom. Ocenení — nominovaní verejnosťou aj organizáciami ako Mládež SČK, CVČ, DOMKA či Senica 2.0 — pomáhajú od prvej pomoci a táborov po starostlivosť o životné prostredie.",
+        "date": "2026-12-09",
+        "date_label": "9. 12. 2026",
+        "source_label": "Zdroj: mesto Senica",
+        "source_category": "Spravodajstvo",
+        "source_url": "https://senica.sk/clanok/dobro-v-meste-2026-pozname-mena-ocenenych"
+      },
       {
         "headline": "Senickí zdravotne postihnutí bilancovali rok a chystajú program na 2027",
         "summary": "Členovia základnej organizácie SZTP č. 35 sa 8. decembra stretli na slávnostnom ukončení roka, prišiel aj primátor Roman Krištofík. Plán na rok 2027 počíta s klubmi, spievankami, pohybovými aktivitami, pobytom v Piešťanoch aj poznávacími zájazdami.",
@@ -46,15 +55,6 @@
         "source_label": "Zdroj: mesto Senica",
         "source_category": "Spravodajstvo",
         "source_url": "https://senica.sk/clanok/senica-ma-za-sebou-mikulassky-vikend"
-      },
-      {
-        "headline": "Charitatívny predaj vo foyeri Domu kultúry ponúkne ručne robené darčeky",
-        "summary": "V utorok 15. decembra od 16:00 budú vo vestibule Domu kultúry predávať vianočné dekorácie a drobnosti, ktoré vyrobili klienti senických sociálnych zariadení. Výťažok pôjde na ich ďalšiu činnosť.",
-        "date": "2026-12-03",
-        "date_label": "3. 12. 2026",
-        "source_label": "Zdroj: mesto Senica",
-        "source_category": "Spravodajstvo",
-        "source_url": "https://senica.sk/clanok/charitativny-predaj-ponukne-darceky-zo-srdca"
       }
     ]
   },
@@ -70,36 +70,6 @@
       "Komunita"
     ],
     "items": [
-      {
-        "name": "Relax cvičenie",
-        "date": "2026-12-09",
-        "day": "9",
-        "month": "December",
-        "time": "10:00",
-        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
-        "category": "Šport",
-        "source_url": "https://ticsenica.sk/podujatie/relax-cvicenie-19/"
-      },
-      {
-        "name": "Vianočný workshop pre dospelých",
-        "date": "2026-12-09",
-        "day": "9",
-        "month": "December",
-        "time": "16:30",
-        "venue": "Záhorské osvetové stredisko, Vajanského 19/5, Senica",
-        "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/vianocny-workshop-pre-dospelych/"
-      },
-      {
-        "name": "Vianočný koncert žiakov tanečného odboru ZUŠ Senica",
-        "date": "2026-12-09",
-        "day": "9",
-        "month": "December",
-        "time": "17:00",
-        "venue": "Dom kultúry, Námestie oslobodenia 11/17, Senica",
-        "category": "Kultúra",
-        "source_url": "https://ticsenica.sk/podujatie/vianocny-koncert-ziakov-tanecneho-odboru-zus-senica-3/"
-      },
       {
         "name": "Ozdoba na stromček",
         "date": "2026-12-10",
@@ -151,6 +121,26 @@
         "source_url": "https://ticsenica.sk/podujatie/senicke-vianoce-3/"
       },
       {
+        "name": "Autorská brošňa alebo osobné vyznamenanie",
+        "date": "2026-12-11",
+        "day": "11",
+        "month": "December",
+        "time": "16:00",
+        "venue": "Záhorská galéria Jána Mudrocha, Sadová 619/3, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/autorska-brosna-alebo-osobne-vyznamenanie/"
+      },
+      {
+        "name": "Vianoce v Stonôžke",
+        "date": "2026-12-11",
+        "day": "11",
+        "month": "December",
+        "time": "16:00",
+        "venue": "Esko, Hollého 750, Senica",
+        "category": "Kultúra",
+        "source_url": "https://ticsenica.sk/podujatie/vianoce-v-stonozke-3/"
+      },
+      {
         "name": "Vianočný koncert – Pocta Whitney Houston",
         "date": "2026-12-11",
         "day": "11",
@@ -159,6 +149,16 @@
         "venue": "Dom kultúry, Námestie oslobodenia 11/17, Senica",
         "category": "Kultúra",
         "source_url": "https://ticsenica.sk/podujatie/vianocny-koncert-pocta-whitney-houston/"
+      },
+      {
+        "name": "Korčuľovanie pre verejnosť",
+        "date": "2026-12-12",
+        "day": "12",
+        "month": "December",
+        "time": "10:30",
+        "venue": "Zimný štadión Senica, Sadová 638/43, Senica",
+        "category": "Šport",
+        "source_url": "https://ticsenica.sk/podujatie/korculovanie-pre-verejnost-zimny-stadion-103/"
       }
     ]
   },
